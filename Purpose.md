@@ -1,0 +1,1 @@
+I am building this app to learn more about React-Native and SQL or other database that I decide on. This app is going to ask the user for a birthday and pull information from a database and display it.
